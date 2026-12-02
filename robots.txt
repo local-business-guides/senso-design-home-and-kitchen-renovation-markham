@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/senso-design-home-and-kitchen-renovation-markham/sitemap.xml
+Sitemap: https://local-business-guides.github.io/senso-design-home-and-kitchen-renovation-markham/news-sitemap.xml
